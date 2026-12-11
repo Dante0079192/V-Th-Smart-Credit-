@@ -1,0 +1,33 @@
+# Separate projects (own repos)
+tienlen/
+OtoCast/
+# Personal data: DB backups and bank statement screenshots
+backup-db-*/
+Transaction/
+*.db
+*.db-shm
+*.db-wal
+# Build / IDE / OS
+.gradle/
+build/
+.kotlin/
+captures/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.claude/
+*.apk
+*.aab
+*.log
+# Signing / secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties
+.env
+.env.*
+google-services.json
